@@ -208,4 +208,4 @@ Not covered by the license:
   remains © CerealCommitter; if you reuse the code, use your own logo.
 - The screenshots in `screenshots\`, which show the game. The Pinball Arcade is © FarSight
   Studios; the tables and their names are trademarks of their respective owners. This project
-  is not affiliated with them and contains none of the game's code or assets.
+  is not affiliated with them and contains none of the game's files or assets.
